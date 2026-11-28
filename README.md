@@ -72,6 +72,20 @@ How should a system represent uncertainty that persists beyond its own recovery?
 
 We welcome examination of these questions from engineering, governance and operational perspectives. The experiments make the questions concrete rather than claiming they are settled.
 
+### Acknowledgments
+
+Stanislav Levarsky contributed to the shared inquiry into consumption record placement and restoration boundaries, and to the examination of independent control and unresolved prior outcomes. Terry Snyder’s lost confirmation challenge prompted our November 14 restart reconciliation investigation.
+
+Richard Lynes contributed the recovery authority principle that restored identity does not renew execution authority. His observation informed a specific architectural extension of our earlier recovery design: a proposal, developed through subsequent internal research, to invalidate authorizations issued before restart. This proposed invalidation mechanism was not implemented in X1 or X2. Separately, his independently developed Genesis AiX operator qualification methodology informed the November 24 exercise. That exercise drew on X2 experimental circumstances and subsequent operational and technical contributions; it did not validate the complete methodology.
+
+Robert “Huck” Huckaby contributed the requirement for accountable ownership of unresolved HOLD cases, which informed portions of the X2 case structure, and identified additional operational requirements during the later exercise.
+
+Commander Ravi Shankar NRK contributed technical scrutiny of detection versus enforcement, evidence independence and operational costs.
+
+Minas Papagiannopoulos independently reviewed the earlier v20 demonstration. His questions concerning evidence traceability, run identity and witness independence prompted a retrospective audit that identified additional limitations in the supporting experimental record.
+
+Stephen Gettel developed the research with AI assisted development and review. These acknowledgments do not determine inventorship, shared ownership, implementation authorship, licensing obligations, protocol adoption or certification. Research dialogue, technical review and contribution acknowledgment do not by themselves establish partnership, equity participation or commercial entitlement. Each participant retains their existing intellectual property rights and independent research history, including the ability to rely on applicable prior art and assert or defend their intellectual property positions. No disclosure of confidential proprietary material is required.
+
 ### Evidence and related public work
 
 This overview summarizes the X1 and X2 closure records dated November 22, 2026 (Notebook records 351 and 353). The underlying implementation and raw evidence remain private. These SHA-256 identifiers refer to the recorded official checker files. They identify material for a future authorized review; they are not independently accessible evidence or proof of correctness.
