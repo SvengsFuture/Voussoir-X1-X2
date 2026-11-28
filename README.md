@@ -22,7 +22,7 @@ Twenty-one runs deliberately broke protective conditions and produced duplicate 
 
 In the tested arrangement with an independent authority record, restoring executor files did not produce a second effect. Independent consumption records were useful, but insufficient for arbitrary restoration of live execution state.
 
-When the authority was unavailable, the correct design held the operation rather than sending it. Forty-two runs required operator reconciliation, including 12 unnecessary refusals where nothing had been sent. Separately, all 198 fresh authorizations presented after restores were accepted.
+When the authority was unavailable, the correct design held the operation rather than sending it. Forty-two runs required reconciliation, including 12 unnecessary refusals where nothing had been sent. Separately, all 198 fresh authorizations presented after restores were accepted.
 
 ### X2: Containing the dispatch window
 
